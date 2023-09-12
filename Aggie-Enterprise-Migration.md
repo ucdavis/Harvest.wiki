@@ -28,5 +28,5 @@
     }
 
 # Notes
-* When UseCoA is turned on, project accounts will try to use the KFS account convert if applicable.
+* When UseCoA is turned on, project accounts will try to use the KFS account convert if applicable. The NaturalAccount portion will be populated with the config setting NormalCoaNaturalAccount
 * COAs must be valid to be sent to Sloth (this includes KFS converted ones), email will/should be generated if invalid
