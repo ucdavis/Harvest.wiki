@@ -4,7 +4,7 @@
 * Set UseCoA to true
 * Update to AE prod settings when available
 * In sloth, only approve txns that have KFS accounts
-* Update all rates to use COAs (Me: Possibly use a DB script to update as there are only about 22 unique accounts in the rates) or manually Brian
+* Update all rates to use COAs (Me: Possibly use a DB script to update as there are only about 22 unique accounts in the rates) or manually Brian/Financial people
 * Once all rates have been updated, go here and update any unprocessed expenses that have KFS accounts: /System/UpdatePendingExpenses
 
 
@@ -28,4 +28,5 @@
     }
 
 # Notes
-* When UseCoA is turned on, 
+* When UseCoA is turned on, project accounts will try to use the KFS account convert if applicable.
+* COAs must be valid to be sent to Sloth (this includes KFS converted ones), email will/should be generated if invalid
