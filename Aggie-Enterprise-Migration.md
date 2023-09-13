@@ -6,6 +6,7 @@
 * In sloth, only approve txns that have KFS accounts
 * Update all rates to use COAs (Me: Possibly use a DB script to update as there are only about 22 unique accounts in the rates) or manually Brian/Financial people
 * Once all rates have been updated, go here and update any unprocessed expenses that have KFS accounts: /System/UpdatePendingExpenses
+* Review logs for KFS accounts that do not auto convert successfully.
 
 
 # January
@@ -16,7 +17,6 @@
 
     "AggieEnterprise": {
     "GraphQlUrl": "[External]",
-    "Token": "[External]",
     "ConsumerKey": "[External]",
     "ConsumerSecret": "[External]",
     "TokenEndpoint": "[External]",
