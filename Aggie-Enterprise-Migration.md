@@ -30,3 +30,4 @@
 # Notes
 * When UseCoA is turned on, project accounts will try to use the KFS account convert if applicable. The NaturalAccount portion will be populated with the config setting NormalCoaNaturalAccount
 * COAs must be valid to be sent to Sloth (this includes KFS converted ones), email will/should be generated if invalid
+* The /System/UpdatePendingExpenses menu choice shows pending expenses. There is a column that shows if the account on the expense is different from the account in the associated rate. You can click on the project and accounts to go there. The update button will updated the unprocessed expenses with the account in the associated rate.
